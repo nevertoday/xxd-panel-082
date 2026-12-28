@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 082｜Watercolor Off the Page: compresses a photo into a few large irregular watercolour patches, then lets one core subject rise out of them as a small isometric / 2.5D world with stacked planes and overlaps, drawn in naive, wonky hand-drawn outlines that often spill past the colour patch; colours are the photo's brightest hues turned into clear blue, lake teal, fresh green, warm yellow, coral, peach and soft violet on generous warm white, with a few short words in thin, rounded, slightly loose editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-082 or asks for naive watercolour with isometric 3D, wonky picture-book or watercolour-diorama illustration from a photo.",
-  "short_description": "水彩跃出纸：让照片里唯一的主角以稚拙轴测立体的样子，从不规则水彩色块里站起来",
+  "short_description": "水彩云托方台·轴测透视·手绘桌游盘：让照片里唯一的主角以稚拙轴测立体的样子，从不规则水彩色块里站起来",
   "zh-CN": {
-    "name": "水彩跃出纸",
+    "name": "水彩云托方台·轴测透视·手绘桌游盘",
+    "old_name": "水彩跃出纸",
+    "open": "像给水彩画吹了口气，原本平摊的画面鼓出了厚度。底色还是软水彩，主角却立了起来。",
+    "points": [
+      {
+        "title": "深蓝退成了几团晕染",
+        "text": "番茄那张，满铺的深蓝退成了顶字和几团浅蓝。周围露着白纸，红番茄却涂得最实。旁边有了空当，红果子不再被蓝底裹死，直接跳了出来。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "软草地托着棱角苹果",
+        "text": "毛茸茸的水彩边铺出云和草地，显得很松。小人推苹果那张，红苹果却削出了切面。几道硬棱线一落，苹果就沉实了，和软底拉开了轻重。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "新手常把水彩和立体混着写，画出来容易糊。改法是拆开写：底用晕染，主角用轴测透视。轴测的平行边没有近大远小，软底托着硬块才立得住。",
+    "trick_prompt": "暖白纸底铺毛边水彩晕染。主体用轴测透视画几何切面与叠层，配微抖手绘线；提纯原图亮色，配手写短句。",
+    "when": "拍亮色、轮廓清楚的小物或建筑时用：甜甜圈、切开的果蔬或大桥。",
     "tagline": "让照片里唯一的主角带着稚拙的立体感，从一片不规则水彩里站起来。",
     "look": "画面先铺几大块不规则水彩，有水痕、颗粒、浓淡和透纸，像柔软的地形或小舞台。唯一的主角以轴测的 2.5D 方式从色块中“站起来”，层叠平面、几何切面和前后遮挡让它像一个立体小世界，局部还会伸出色块边界。造型稚拙歪扭，比例略夸张、轮廓线粗细不匀带抖动，但轴测方向是清楚的。颜色取照片里最亮的那几种，调成清澈蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉、柔紫，主角色更实更鲜，周围大片暖白。几个字用纤细圆润、略松动的编辑字体沿色块或轴线排开。",
     "traits": [

@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-082"
-  short_description: "水彩跃出纸：让照片里唯一的主角以稚拙轴测立体的样子，从不规则水彩色块里站起来"
+  short_description: "水彩云托方台·轴测透视·手绘桌游盘：让照片里唯一的主角以稚拙轴测立体的样子，从不规则水彩色块里站起来"
   default_prompt: "Use $xxd-panel-082 to turn my photo into Watercolor Off the Page artwork."
 
 policy:
