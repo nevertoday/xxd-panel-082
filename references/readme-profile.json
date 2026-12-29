@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 082｜Watercolor Off the Page: compresses a photo into a few large irregular watercolour patches, then lets one core subject rise out of them as a small isometric / 2.5D world with stacked planes and overlaps, drawn in naive, wonky hand-drawn outlines that often spill past the colour patch; colours are the photo's brightest hues turned into clear blue, lake teal, fresh green, warm yellow, coral, peach and soft violet on generous warm white, with a few short words in thin, rounded, slightly loose editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-082 or asks for naive watercolour with isometric 3D, wonky picture-book or watercolour-diorama illustration from a photo.",
+  "skill_description": "XXD Panel 082｜Watercolour Cloud Stage · Isometric Projection · Game Board: compresses a photo into a few large irregular watercolour patches, then lets one core subject rise out of them as a small isometric / 2.5D world with stacked planes and overlaps, drawn in naive, wonky hand-drawn outlines that often spill past the colour patch; colours are the photo's brightest hues turned into clear blue, lake teal, fresh green, warm yellow, coral, peach and soft violet on generous warm white, with a few short words in thin, rounded, slightly loose editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-082 or asks for naive watercolour with isometric 3D, wonky picture-book or watercolour-diorama illustration from a photo. Formerly Watercolor Off the Page.",
   "short_description": "水彩云托方台·轴测透视·手绘桌游盘：让照片里唯一的主角以稚拙轴测立体的样子，从不规则水彩色块里站起来",
   "zh-CN": {
     "name": "水彩云托方台·轴测透视·手绘桌游盘",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Watercolor Off the Page",
+    "name": "Watercolour Cloud Stage · Isometric Projection · Game Board",
+    "old_name": "Watercolor Off the Page",
+    "open": "It's as if someone blew air into a flat watercolour and puffed it up with depth. The background stays soft watercolour, while the main subject rises right off the page.",
+    "points": [
+      {
+        "title": "Deep blue retreats into soft washes",
+        "text": "In the tomato picture, the full deep blue background retreats into the top title and a few pale blue patches. White paper shows all around, while the red tomatoes carry the most solid colour. With open space beside them, the red fruit is no longer buried in blue and jumps straight out.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "Soft grass holds up faceted apples",
+        "text": "In the picture where a small figure pushes an apple, fuzzy-edged watercolour washes lay down clouds and grass with a loose, easy feel. The red apples, though, are carved into crisp facets. A few hard ridge lines anchor them with real weight, separating solid fruit from the light wash beneath.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Beginners often mix watercolour and 3D terms in the same line, so the whole image blurs into mush. Split them up instead: keep soft washes for the ground, and put the main subject in isometric projection. With parallel edges that never shrink into the distance, the solid blocks stand firm on the soft base.",
+    "trick_prompt": "Warm white paper ground with fuzzy-edged watercolour washes. Draw the main subject in isometric projection with geometric facets, layered planes, and gently trembling hand-drawn lines. Use bright, clean colours lifted from the source image, paired with a short handwritten phrase.",
+    "when": "Great for bright, clearly outlined small objects or architecture, such as doughnuts, sliced fruit and veg, or a big bridge.",
     "tagline": "Lets the one main subject of your photo stand up out of a loose watercolour patch as a naive little 3D world.",
     "look": "A few large irregular watercolour patches come first, with water marks, grain, light and dark shifts and paper showing through, like soft terrain or a small stage. The one main subject rises out of them in isometric 2.5D, with stacked planes, geometric facets and overlaps that make it a small 3D world, sometimes reaching past the patch's edge. Its shapes are naive and wonky, with slightly exaggerated proportions and uneven, shaky outlines, but the isometric direction stays clear. Colours are the brightest in the photo, turned into clear blue, lake teal, fresh green, warm yellow, coral, peach and soft violet, with the subject's colours firmer and brighter, surrounded by wide warm white. A few words in thin, rounded, slightly loose editorial type follow a patch or an axis.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "紙から飛び出す水彩",
-    "tagline": "写真のただ一人の主役が、不規則な水彩の色面から素朴な立体となって立ち上がります。",
+    "name": "水彩雲にのる四角い台・アイソメトリック・手描きゲーム盤",
+    "old_name": "紙から飛び出す水彩",
+    "open": "水彩画にふっと息を吹き込んで、ぺたんこだった絵に厚みを出したような仕上がりです。背景はやわらかい水彩のままなのに、主役だけがすっと立ち上がっています。",
+    "points": [
+      {
+        "title": "深い青は数か所のにじみに",
+        "text": "トマトの1枚は、一面を埋めていた深い青が引いて、上の文字といくつかの淡い青のにじみだけになりました。まわりに白い紙が見える一方、赤いトマトはいちばんしっかり塗り込まれています。横に余白ができたおかげで、青い背景に埋もれず、赤い実がそのまま前に飛び出しています。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "やわらかい草地にのる角ばったりんご",
+        "text": "小さな人がりんごを押す1枚は、ふんわりとした水彩の縁で雲や草地を広げ、肩の力が抜けた雰囲気です。それなのに、赤いりんごだけは面を切り落としたように角ばらせてあります。硬い稜線を数本入れるだけでりんごに重みが生まれ、やわらかい背景とのあいだに軽重の差がはっきり出ています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "慣れないうちは、水彩と立体をひとまとめに書いてしまい、全体がぼやけがちです。コツは分けて書くことです。背景はにじみ、主役はアイソメトリックと指定します。アイソメトリックは平行な辺の傾きがそろっていて、遠くへ行っても小さくなりません。だから、やわらかい背景に硬い立体をのせてもしっかり立ちます。",
+    "trick_prompt": "温かみのある白い紙に、縁がふわっとにじむ水彩の色面を敷く。主役はアイソメトリックで、幾何学的なカット面と積み重なる層を描き、わずかに震える手描き線を合わせる。元写真の明るい色をより澄んだ色にして使い、手書き風の短い言葉を配置する。",
+    "when": "色が明るく輪郭のはっきりした小物や建物を撮ったときに合います。ドーナツ、カットした果物や野菜、大きな橋の写真などに向いています。",
+    "tagline": "写真の主役が1つだけ、不規則な水彩の色面から素朴な立体になって立ち上がります。",
     "look": "まず不規則な水彩の大きな色面をいくつか広げます。水の跡、粒子、濃淡、紙の透けがあり、柔らかな地形や小さな舞台のようです。ただ一つの主役はそこからアイソメトリックの 2.5D で立ち上がり、重なる平面、幾何学的な切り面、前後の重なりで小さな立体の世界になり、ところどころ色面の縁からはみ出します。形は素朴でいびつ、比率は少し誇張され、輪郭は太さが揃わず震えていますが、アイソメトリックの向きははっきりしています。色は写真のいちばん明るい色を、澄んだ青、湖の青緑、若草色、暖かい黄、コーラル、ピーチ、柔らかな紫にし、主役の色はより確かで鮮やかに、まわりは広い温かな白です。細く丸みのある少しゆるい編集書体の数語が、色面や軸に沿って並びます。",
     "traits": [
-      "素朴でいびつ",
-      "アイソメトリック/2.5D",
-      "重なる平面",
-      "生き生きした癒やしの色",
-      "不器用な主役",
-      "広い余白"
+      "素朴でいびつなタッチ",
+      "アイソメトリック・2.5D",
+      "積み重なる平面",
+      "鮮やかで心地よい配色",
+      "素朴に描いた主役",
+      "たっぷりの余白"
     ],
     "good": [
       "量感のある一つの主役：小さな家、灯台、バス、本棚",
@@ -88,15 +122,32 @@
     ]
   },
   "ko": {
-    "name": "종이를 뛰쳐나온 수채",
-    "tagline": "사진 속 단 하나의 주인공이 불규칙한 수채 색면에서 천진한 입체가 되어 일어섭니다.",
+    "name": "수채 구름 받침대 · 아이소메트릭 투영 · 보드게임판",
+    "old_name": "종이를 뛰쳐나온 수채",
+    "open": "수채화에 바람을 불어넣은 듯, 납작하던 그림에 두께가 생겼어요. 바탕은 여전히 부드러운 수채인데 주인공만 오뚝 서 있어요.",
+    "points": [
+      {
+        "title": "번진 얼룩 몇 개로 물러난 짙은 파랑",
+        "text": "토마토 그림이에요. 원본 화면을 가득 채웠던 짙은 파랑이 맨 위 글자와 옅게 번진 파란 얼룩 몇 개로 물러났어요. 주변에는 흰 종이가 드러나고 빨간 토마토만 가장 진하고 꽉 차게 칠해졌어요. 옆에 여백이 생기니 빨간 열매가 파란 바탕에 갇히지 않고 곧장 앞으로 튀어나와요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "부드러운 풀밭이 떠받친 각진 사과",
+        "text": "작은 인물이 사과를 미는 그림이에요. 가장자리가 부드럽게 번진 수채로 구름과 풀밭을 깔아 여유롭고 편안해 보여요. 반면 빨간 사과는 여러 면을 깎아 낸 듯 각지게 그렸어요. 단단한 모서리 선 몇 줄이 잡히니 사과가 묵직해지고, 부드러운 바닥과 무게감 차이가 또렷해져요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "초보자는 수채화와 입체감을 한데 섞어 적기 쉬운데, 그러면 그림이 뭉개지기 일쑤예요. 나눠서 적는 게 답이에요. 바탕은 번짐으로, 주인공은 아이소메트릭 투영으로 지시하세요. 아이소메트릭 투영은 평행한 변이 멀어져도 서로 모이거나 작아지지 않아서, 부드러운 바탕이 떠받치는 단단한 덩어리가 또렷하게 설 수 있어요.",
+    "trick_prompt": "따뜻한 흰색 종이 바탕에 가장자리가 부드럽게 번진 수채를 깔아 둠. 주인공은 아이소메트릭 투영으로 기하학적 각면과 겹쳐진 평면을 표현하고, 살짝 떨리는 손그림 선을 더함. 원본의 밝은 색을 맑게 뽑아 쓰고 짧은 손글씨 문구 배치.",
+    "when": "색이 밝고 윤곽이 뚜렷한 소품이나 건물을 찍었을 때 잘 맞아요. 도넛, 잘라 놓은 과일과 채소, 큰 다리 같은 사진에 써 보세요.",
+    "tagline": "사진 속 단 하나의 주인공이 불규칙한 수채 얼룩에서 서툴고 귀여운 입체적인 모습으로 오뚝 섭니다.",
     "look": "먼저 불규칙한 큰 수채 색면 몇 개를 펼칩니다. 물 자국, 입자, 농담, 비치는 종이가 있어 부드러운 지형이나 작은 무대 같습니다. 단 하나의 주인공은 그 위로 아이소메트릭 2.5D로 일어서며, 겹친 평면과 기하학적 단면, 앞뒤 겹침이 작은 입체 세계를 만들고, 군데군데 색면 경계 밖으로 뻗어 나옵니다. 형태는 천진하고 삐뚤며 비율은 살짝 과장되고, 윤곽선은 굵기가 고르지 않고 떨리지만 아이소메트릭 방향은 분명합니다. 색은 사진에서 가장 밝은 색을 맑은 파랑, 호수 청록, 연두, 따뜻한 노랑, 코랄, 피치, 연보라로 바꾸고, 주인공의 색은 더 단단하고 선명하게, 주변은 넓은 따뜻한 흰색입니다. 가늘고 둥글며 조금 느슨한 편집 서체 몇 단어가 색면이나 축을 따라 놓입니다.",
     "traits": [
-      "천진하고 삐뚤게",
-      "아이소메트릭/2.5D",
-      "겹친 평면",
-      "생기 있는 힐링 색",
-      "서툰 주인공",
+      "나이브 아트풍의 삐뚤빼뚤한 느낌",
+      "아이소메트릭 투영/2.5D",
+      "겹쳐진 평면",
+      "생기 있고 편안한 배색",
+      "서툴고 귀여운 주인공",
       "넓은 여백"
     ],
     "good": [
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "ألوان مائية تقفز من الورق",
-    "tagline": "يجعل العنصر الرئيسي الوحيد في صورتك ينهض من بقعة ألوان مائية حرّة عالماً صغيراً مجسّماً بسيطاً.",
+    "name": "غيوم ألوان مائية تحمل منصة · إسقاط متساوي القياس · لوح لعب",
+    "old_name": "ألوان مائية تقفز من الورق",
+    "open": "كأن أحداً نفخ في لوحة ألوان مائية، فاكتسبت سُمكاً بعد أن كانت مسطحة. بقيت الخلفية ناعمة كالألوان المائية، لكن العنصر الرئيسي برز مجسماً.",
+    "points": [
+      {
+        "title": "الأزرق الداكن تراجع إلى بقع ناعمة",
+        "text": "في صورة الطماطم، تراجع الأزرق الداكن الذي كان يملأ الخلفية إلى عنوان في الأعلى وبضع بقع زرقاء فاتحة. بقي الورق الأبيض ظاهراً حولها، بينما طُليت الطماطم الحمراء باللون الأكثر كثافةً وتشبّعاً. ومع وجود هذه المساحة الفارغة، لم تعد الثمار الحمراء محاصرة بالخلفية الزرقاء، بل برزت مباشرة إلى الأمام.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "عشب ناعم يحمل تفاحاً حاد الحواف",
+        "text": "في الصورة التي يدفع فيها شخص صغير تفاحة، رُسمت الغيوم والعشب بحواف مائية ناعمة ومتلاشية، فبدت خفيفة ومريحة. لكن التفاحة الحمراء نُحتت بأوجه هندسية مسطحة. وبمجرد تحديد بضع حواف حادة بين هذه الأوجه، اكتسبت التفاحة وزناً وثباتاً، واتضح الفرق بين ثقلها وخفة الخلفية.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "كثيراً ما يخلط المبتدئون بين الألوان المائية والتجسيم في وصف واحد، فتخرج الصورة ضبابية. الحل هو الفصل بينهما: اجعل الخلفية بقعاً مائية متدرجة، وارسم العنصر الرئيسي بإسقاط متساوي القياس. ففي هذا الإسقاط لا تتقارب الحواف المتوازية ولا يصغر حجم الأشياء مع البُعد، لذلك تثبت الكتل الصلبة بوضوح فوق الخلفية الناعمة.",
+    "trick_prompt": "خلفية ورق أبيض دافئ تتوزع عليها بقع ألوان مائية متدرجة ذات حواف ناعمة غير منتظمة. ارسم العنصر الرئيسي بإسقاط متساوي القياس يبرز الأوجه الهندسية المسطحة والسطوح المتراكبة، مع خطوط مرسومة يدوياً بارتجاف بسيط. استخرج الألوان المشرقة من الصورة الأصلية وزد نقاءها، وأضف عبارة قصيرة بخط اليد.",
+    "when": "مناسب عند تصوير أشياء صغيرة أو مبانٍ بألوان مشرقة وحدود واضحة، مثل قطعة دونات، أو خضروات وفواكه مقطّعة، أو جسر كبير.",
+    "tagline": "يجعل العنصر الرئيسي الوحيد في صورتك ينهض من بقعة ألوان مائية غير منتظمة، مجسماً ببساطة طفولية.",
     "look": "تُفرش أولاً بضع بقع كبيرة غير منتظمة من الألوان المائية، فيها آثار ماء وحبيبات وتدرّج بين الفاتح والداكن وورق يظهر من تحتها، كتضاريس ناعمة أو خشبة مسرح صغيرة. ينهض منها العنصر الرئيسي الوحيد بمنظور متساوي القياس شبه ثلاثي الأبعاد، بطبقات مسطّحة متراكبة وأوجه هندسية وتداخلات تجعله عالماً مجسّماً صغيراً، ويتجاوز أحياناً حافة البقعة. أشكاله ساذجة ومائلة، بنِسب مبالغ فيها قليلاً وخطوط محيطية متفاوتة مرتعشة، لكن اتجاه المنظور يبقى واضحاً. الألوان هي الأكثر إشراقاً في الصورة، محوّلة إلى أزرق صافٍ وفيروزي البحيرة وأخضر طري وأصفر دافئ ومرجاني وخوخي وبنفسجي ناعم، وألوان العنصر أمتن وأزهى، يحيط بها أبيض دافئ واسع. وتمتد كلمات قليلة بحرف تحريري رفيع مستدير مرتخٍ قليلاً على حافة بقعة أو محور.",
     "traits": [
-      "ساذج ومائل",
-      "متساوي القياس 2.5D",
-      "طبقات متراكبة",
-      "ألوان حيّة مريحة",
-      "بطل أخرق",
-      "فراغ واسع"
+      "بساطة طفولية وخطوط مرتجفة",
+      "إسقاط متساوي القياس / شبه ثلاثي الأبعاد",
+      "سطوح متراكبة",
+      "ألوان مشرقة ومريحة",
+      "عنصر رئيسي مرسوم ببساطة طفولية",
+      "مساحة بيضاء واسعة"
     ],
     "good": [
       "عنصر واحد ذو كتلة واضحة: بيت صغير، منارة، حافلة، رفّ كتب",

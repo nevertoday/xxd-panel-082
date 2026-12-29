@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 082｜Watercolor Off the Page
+# XXD Panel 082｜Watercolour Cloud Stage · Isometric Projection · Game Board
 
 **Lets the one main subject of your photo stand up out of a loose watercolour patch as a naive little 3D world.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's as if someone blew air into a flat watercolour and puffed it up with depth. The background stays soft watercolour, while the main subject rises right off the page.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Deep blue retreats into soft washes"><br><strong>Deep blue retreats into soft washes</strong><br>In the tomato picture, the full deep blue background retreats into the top title and a few pale blue patches. White paper shows all around, while the red tomatoes carry the most solid colour. With open space beside them, the red fruit is no longer buried in blue and jumps straight out.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Soft grass holds up faceted apples"><br><strong>Soft grass holds up faceted apples</strong><br>In the picture where a small figure pushes an apple, fuzzy-edged watercolour washes lay down clouds and grass with a loose, easy feel. The red apples, though, are carved into crisp facets. A few hard ridge lines anchor them with real weight, separating solid fruit from the light wash beneath.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often mix watercolour and 3D terms in the same line, so the whole image blurs into mush. Split them up instead: keep soft washes for the ground, and put the main subject in isometric projection. With parallel edges that never shrink into the distance, the solid blocks stand firm on the soft base.
+
+Copy this line:
+
+> Warm white paper ground with fuzzy-edged watercolour washes. Draw the main subject in isometric projection with geometric facets, layered planes, and gently trembling hand-drawn lines. Use bright, clean colours lifted from the source image, paired with a short handwritten phrase.
+
+**When to use it:** Great for bright, clearly outlined small objects or architecture, such as doughnuts, sliced fruit and veg, or a big bridge.
+
+**Formerly:** Watercolor Off the Page<br>**Keywords:** Naive and wonky · Isometric 2.5D · Stacked planes · Lively soothing colour · Clumsy hero · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 082 prompt.
 
-- **What it looks like:** A few large irregular watercolour patches come first, with water marks, grain, light and dark shifts and paper showing through, like soft terrain or a small stage. The one main subject rises out of them in isometric 2.5D, with stacked planes, geometric facets and overlaps that make it a small 3D world, sometimes reaching past the patch's edge. Its shapes are naive and wonky, with slightly exaggerated proportions and uneven, shaky outlines, but the isometric direction stays clear. Colours are the brightest in the photo, turned into clear blue, lake teal, fresh green, warm yellow, coral, peach and soft violet, with the subject's colours firmer and brighter, surrounded by wide warm white. A few words in thin, rounded, slightly loose editorial type follow a patch or an axis.
-- **Keywords:** Naive and wonky · Isometric 2.5D · Stacked planes · Lively soothing colour · Clumsy hero · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
